@@ -1,0 +1,44 @@
+--- HOW TO PLAY ---
+
+This game is very similar to regular Chess.
+Your goal is to checkmate the opponent's General (G).
+If the General is not in check but the player has no
+legal moves, it is still a loss for that player. 
+(Would be considered stalemate in regular Chess)
+
+Click on a piece of your colour to select it and click 
+on a highlighted space on the board to move it.
+
+The gap in the middle of the board is the "River", and 
+the areas with the crossed lines are the "Palaces".
+Each piece interacts with them differently.
+
+
+--- PIECE BEHAVIOUR ---
+
+(G) - General : Moves and captures 1 point 
+    horizontally or vertically. Cannot leave the palace. 
+    (basically the King in Chess)
+    The two Generals cannot face each other on the same
+    open column (no intervening pieces in between). 
+
+(A) - Advisor : Moves and captures 1 point diagonally. 
+    Cannot leave the palace.
+
+(E) - Elephant : Moves and captures exactly 2 points 
+    diagonally. Cannot jump over pieces, and cannot 
+    cross the river.
+
+(H) - Horse : Moves and captures 1 point 
+    horizontally/vertically and 1 point diagonally. 
+    Cannot jump over pieces adjacent to it.
+
+(R) - Chariot : Moves and captures any distance 
+    horizontally/vertically. (basically a Rook)
+
+(C) - Cannon : Moves like the chariot, but can only 
+    capture by jumping over another piece in it's path.
+
+(S) - Soldier : Moves and captures 1 point forward. 
+    After crossing the river, it can also move/capture 
+    sideways. Cannot move backwards.
